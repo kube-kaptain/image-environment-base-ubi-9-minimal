@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.5-1739420147
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796160797
 # Always use the most specific tag possible
 
 # Architecture from build system (used for binary downloads)
